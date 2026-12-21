@@ -11,6 +11,8 @@ A 2015 LULC classification for Ilaje derived from **Landsat 8** imagery obtained
 | Water Bodies | 47,314 | 2.94 |
 | **Total** | **1,608,423** | **100.00** |
 
+![Ilaje 2015 LULC Map](Ilaje_2015_LULC.jpg)
+
 ### Methodology (ArcMap — Maximum Likelihood Classification)
 1. **Data Acquisition & Prep:** Downloaded 2015 Landsat 8 scenes from USGS, clipped to the Ilaje study boundary, and created the target band composite.
 2. **Training Samples:** Opened the **Image Classification** toolbar, drew polygons for each LULC class across distinct spectral signatures, and inspected histograms/scatterplots to reduce overlap.
